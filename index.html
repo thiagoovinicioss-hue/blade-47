@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BLADE 47 — Barbearia de precisão. Agendamentos, serviços e o ritual de um corte sob medida para o homem contemporâneo." />
+  <meta name="theme-color" content="#0a0a0b" />
+  <title>BLADE 47 — Barbearia de Precisão</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#top" class="brand" aria-label="BLADE 47 — início">
+        <span class="brand__mark">47</span>
+        <span class="brand__text">
+          <span class="brand__name">BLADE</span>
+          <span class="brand__sub">Barbearia · Precisão</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#precos">Preços</a>
+        <a href="#barbeiros">Barbeiros</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="#agendar" class="btn btn--accent btn--sm js-book">Agendar horário</a>
+        <button class="nav__burger" id="navBurger" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="nav__drawer" id="navDrawer">
+      <a href="#servicos">Serviços</a>
+      <a href="#precos">Preços</a>
+      <a href="#barbeiros">Barbeiros</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#localizacao">Localização</a>
+      <a href="#agendar" class="btn btn--accent btn--block js-book">Agendar horário</a>
+      <a href="tel:+551140021622" class="nav__drawer-phone">+55 11 4002-1622</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero__bg">
+        <div class="hero__image" style="--img:url('https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=1920&auto=format&fit=crop')"></div>
+        <div class="hero__veil"></div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="hero__content container">
+        <p class="eyebrow" data-anim="fade-up">Barbearia · Precisão · Ritual</p>
+        <h1 class="hero__title" data-anim="fade-up">
+          <span class="hero__line">O corte é a assinatura.</span>
+          <span class="hero__line hero__line--accent">A postura é a sua.</span>
+        </h1>
+        <p class="hero__sub" data-anim="fade-up">
+          Grooming sob medida, executado por mestres. Cada detalhe pensado para o homem
+          que não se contenta com o comum — e que entre em tempo real.
+        </p>
+        <div class="hero__cta" data-anim="fade-up">
+          <a href="#agendar" class="btn btn--accent btn--lg js-book">Agendar horário</a>
+          <a href="#servicos" class="btn btn--ghost btn--lg">Ver serviços</a>
+        </div>
+        <div class="hero__meta" data-anim="fade-up">
+          <div class="hero__stat">
+            <strong>4.9</strong>
+            <span>Avaliação Google</span>
+          </div>
+          <div class="hero__stat">
+            <strong>17.000+</strong>
+            <span>Cortes entregues</span>
+          </div>
+          <div class="hero__stat">
+            <strong>120</strong>
+            <span>Minutos por ritual</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#servicos" class="hero__scroll" aria-label="Rolar para serviços">
+        <span class="hero__scroll-line"></span>
+        <span>Rolar</span>
+      </a>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Precisão</span><i>◆</i>
+        <span>Ritual</span><i>◆</i>
+        <span>Mestria</span><i>◆</i>
+        <span>Estética</span><i>◆</i>
+        <span>Estilo</span><i>◆</i>
+        <span>Precisão</span><i>◆</i>
+        <span>Ritual</span><i>◆</i>
+        <span>Mestria</span><i>◆</i>
+        <span>Estética</span><i>◆</i>
+        <span>Estilo</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- ===== SERVIÇOS ===== -->
+    <section class="section services" id="servicos">
+      <div class="container">
+        <div class="section__head" data-anim="fade-up">
+          <p class="eyebrow">01 — Serviços</p>
+          <h2 class="section__title">O que levamos <span class="accent">a sério</span></h2>
+          <p class="section__lead">Nada de cortes genéricos. Cada serviço é um processo
+          orientado por consulta, medida e ajuste — concluído com uma toalha quente como selo.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card" data-anim="rise">
+            <div class="service-card__icon" data-icon="scissors"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="14" r="4.5"/><circle cx="9" cy="34" r="4.5"/><path d="M50 6 22 24"/><path d="M13 16l30 8"/><path d="M50 30 22 12"/><path d="M13 32l30-8"/></svg></div>
+            <h3>Corte Clássico</h3>
+            <p>Fade, tesoura ou navalha. Consulta de formato + acabamento de precisão milimétrica.</p>
+            <span class="service-card__meta">40 min — a partir de R$ 85</span>
+          </article>
+          <article class="service-card" data-anim="rise" style="--delay:.08s">
+            <div class="service-card__icon" data-icon="blade"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 40 40 8"/><path d="M33 15l6 6"/><path d="M25 19l6 6"/><path d="M40 8l4-4 8 8-8 4-8 8-4-4z" stroke-width="1"/></svg></div>
+            <h3>Barba Executiva</h3>
+            <p>Contorno, navalha quente e toalha quente. O desenho que sustenta a sua imagem.</p>
+            <span class="service-card__meta">30 min — a partir de R$ 60</span>
+          </article>
+          <article class="service-card" data-anim="rise" style="--delay:.16s">
+            <div class="service-card__icon" data-icon="king"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14l4 6 4-6 6 10 6-10 4 6 4-6-3 24H13z"/><path d="M13 40h22"/><path d="M18 34h12"/></svg></div>
+            <h3>Ritual Completo BLADE 47</h3>
+            <p>O pacote assinatura: corte, barba, sobrancelha, toalha quente e finalização.</p>
+            <span class="service-card__meta">90 min — a partir de R$ 150</span>
+          </article>
+          <article class="service-card" data-anim="rise" style="--delay:.24s">
+            <div class="service-card__icon" data-icon="drop"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4C24 4 9 20.5 9 30a15 15 0 0 0 30 0C39 20.5 24 4 24 4z"/><path d="M16 32a8.5 8.5 0 0 0 8 6"/></svg></div>
+            <h3>Tratamento Capilar</h3>
+            <p>Hidratação e nutrição profunda. Couro cabeludo saudável, estilo duradouro.</p>
+            <span class="service-card__meta">30 min — a partir de R$ 55</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PREÇOS ===== -->
+    <section class="section pricing" id="precos">
+      <div class="container">
+        <div class="section__head" data-anim="fade-up">
+          <p class="eyebrow">02 — Preços</p>
+          <h2 class="section__title">Investimento <span class="accent">claro</span></h2>
+          <p class="section__lead">Preço e duração visíveis antes de agendar. Sem surpresa na cadeira.</p>
+        </div>
+
+        <div class="pricing__table" data-anim="rise">
+          <div class="pricing__row">
+            <div class="pricing__name">
+              <h3>Corte Clássico</h3>
+              <p>Fade, tesoura, máquina — com consulta e acabamento</p>
+            </div>
+            <span class="pricing__duration">40 min</span>
+            <span class="pricing__price">R$ 85</span>
+          </div>
+          <div class="pricing__row">
+            <div class="pricing__name">
+              <h3>Corte + Barba</h3>
+              <p>Combo essencial para a manutenção quinzenal</p>
+            </div>
+            <span class="pricing__duration">70 min</span>
+            <span class="pricing__price">R$ 130</span>
+          </div>
+          <div class="pricing__row pricing__row--featured">
+            <div class="pricing__name">
+              <h3>Ritual Completo<em>Mais procurado</em></h3>
+              <p>Corte, barba, sobrancelha, toalha quente & finalização</p>
+            </div>
+            <span class="pricing__duration">90 min</span>
+            <span class="pricing__price">R$ 150</span>
+          </div>
+          <div class="pricing__row">
+            <div class="pricing__name">
+              <h3>Barba Executiva</h3>
+              <p>Contorno com navalha e toalha quente</p>
+            </div>
+            <span class="pricing__duration">30 min</span>
+            <span class="pricing__price">R$ 60</span>
+          </div>
+          <div class="pricing__row">
+            <div class="pricing__name">
+              <h3>Sobrancelha & Acabamento</h3>
+              <p>Contorno preciso para o conjunto do rosto</p>
+            </div>
+            <span class="pricing__duration">15 min</span>
+            <span class="pricing__price">R$ 30</span>
+          </div>
+          <div class="pricing__row">
+            <div class="pricing__name">
+              <h3>Tratamento Capilar</h3>
+              <p>Hidratação, nutrição e massagem no couro cabeludo</p>
+            </div>
+            <span class="pricing__duration">30 min</span>
+            <span class="pricing__price">R$ 55</span>
+          </div>
+        </div>
+
+        <p class="pricing__note" data-anim="fade-up">Prefere falar com a gente? Ligue para
+          <a href="tel:+551140021622">+55 11 4002-1622</a> ou
+          <button class="link js-book">agende online</button>.</p>
+      </div>
+    </section>
+
+    <!-- ===== BARBEIROS ===== -->
+    <section class="section barbers" id="barbeiros">
+      <div class="container">
+        <div class="section__head" data-anim="fade-up">
+          <p class="eyebrow">03 — Os mestres</p>
+          <h2 class="section__title">Quem está <span class="accent">na cadeira</span></h2>
+          <p class="section__lead">Escolha seu barbeiro pelo estilo. Cada um tem assinatura,
+          especialidade e agenda própria.</p>
+        </div>
+
+        <div class="barbers__grid">
+          <article class="barber-card" data-anim="rise">
+            <div class="barber-card__photo" style="--img:url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop')"></div>
+            <div class="barber-card__body">
+              <p class="barber-card__role">Fundador · Corte Clássico</p>
+              <h3>Rafael Moreira</h3>
+              <p class="barber-card__bio">14 anos de navalha. Perfeccionista de fades e
+              contornos que definem o rosto.</p>
+              <a href="#agendar" class="link js-book">Agendar com Rafael</a>
+            </div>
+          </article>
+          <article class="barber-card" data-anim="rise" style="--delay:.1s">
+            <div class="barber-card__photo" style="--img:url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800&auto=format&fit=crop')"></div>
+            <div class="barber-card__body">
+              <p class="barber-card__role">Sênior · Barba & Navalha</p>
+              <h3>Lucas Ferraz</h3>
+              <p class="barber-card__bio">Especialista em barba cheia e desenhos com navalha
+              quente. Ato de precisão, não de pressa.</p>
+              <a href="#agendar" class="link js-book">Agendar com Lucas</a>
+            </div>
+          </article>
+          <article class="barber-card" data-anim="rise" style="--delay:.2s">
+            <div class="barber-card__photo" style="--img:url('https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=800&auto=format&fit=crop')"></div>
+            <div class="barber-card__body">
+              <p class="barber-card__role">Sênior · Técnica & Estilo</p>
+              <h3>Diego Santana</h3>
+              <p class="barber-card__bio">Referência em fades técnicos e cortes modernos. Seu
+              estilo é a sua liderança.</p>
+              <a href="#agendar" class="link js-book">Agendar com Diego</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIÊNCIA ===== -->
+    <section class="section experience" id="experiencia">
+      <div class="container">
+        <div class="experience__grid">
+          <div class="experience__visual" data-anim="fade-right">
+            <div class="experience__img" style="--img:url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=1200&auto=format&fit=crop')"></div>
+            <div class="experience__badge">
+              <strong>Desde 2017</strong>
+              <span>Uma década de afinação</span>
+            </div>
+          </div>
+          <div class="experience__content" data-anim="fade-up">
+            <p class="eyebrow">04 — A experiência</p>
+            <h2 class="section__title">Mais que um corte,<br /><span class="accent">um ritual</span></h2>
+            <p class="section__lead">Na BLADE 47, você não ocupa um horário — você reserva um
+            momento. Recepção a contrato seco, toalha quente, um single malt à mão e um barbeiro
+            que ouve antes de tocar.</p>
+            <ul class="experience__list">
+              <li><span>Bebida de boas-vindas</span><span>Café, whisky ou água tônica</span></li>
+              <li><span>Consulta de estilo</span><span>Análise de formato de rosto</span></li>
+              <li><span>Toalha quente</span><span>Selo de encerramento em todo ritual</span></li>
+              <li><span>Finalização premium</span><span>Pomada, óleo e vaporizador</span></li>
+            </ul>
+            <a href="#agendar" class="btn btn--accent js-book">Vivenciar o ritual</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALERIA ===== -->
+    <section class="section gallery" id="galeria">
+      <div class="container">
+        <div class="section__head" data-anim="fade-up">
+          <p class="eyebrow">05 — Galeria</p>
+          <h2 class="section__title">O ambiente & <span class="accent">o ofício</span></h2>
+        </div>
+
+        <div class="gallery__grid" data-anim="rise">
+          <figure class="gallery__item gallery__item--tall" style="--img:url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=900&auto=format&fit=crop')">
+            <figcaption>Cadeiras de couro sob luz quente</figcaption>
+          </figure>
+          <figure class="gallery__item" style="--img:url('https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=900&auto=format&fit=crop')">
+            <figcaption>O corte em movimento</figcaption>
+          </figure>
+          <figure class="gallery__item" style="--img:url('https://images.unsplash.com/photo-1587909209111-5097ee578ec3?q=80&w=900&auto=format&fit=crop')">
+            <figcaption>Navalha quente em trabalho</figcaption>
+          </figure>
+          <figure class="gallery__item" style="--img:url('https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=900&auto=format&fit=crop')">
+            <figcaption>Detalhe de acabamento</figcaption>
+          </figure>
+          <figure class="gallery__item" style="--img:url('https://images.unsplash.com/photo-1605497788044-5a32c7078486?q=80&w=900&auto=format&fit=crop')">
+            <figcaption>Ritual da toalha quente</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--tall" style="--img:url('https://images.unsplash.com/photo-1526045478516-99145907023c?q=80&w=900&auto=format&fit=crop')">
+            <figcaption>A bancada do mestre</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AVALIAÇÕES ===== -->
+    <section class="section reviews" id="avaliacoes">
+      <div class="container">
+        <div class="section__head" data-anim="fade-up">
+          <p class="eyebrow">06 — Avaliações</p>
+          <h2 class="section__title">Quem senta, <span class="accent">volta</span></h2>
+          <div class="reviews__score" data-anim="fade-up">
+            <div class="reviews__stars" aria-label="5 estrelas">★★★★★</div>
+            <p><strong>4.9</strong> · baseado em 312 avaliações no Google</p>
+          </div>
+        </div>
+
+        <div class="reviews__grid">
+          <blockquote class="review-card" data-anim="rise">
+            <div class="review-card__stars">★★★★★</div>
+            <p>“Entrei pra dar um trato e saí com o melhor corte da minha vida. O Rafael entendeu
+            meu rosto antes de tocar a máquina. Virou meu ritual quinzenal.”</p>
+            <footer><strong>Marcos Vinícius</strong><span>Cliente desde 2019</span></footer>
+          </blockquote>
+          <blockquote class="review-card" data-anim="rise" style="--delay:.08s">
+            <div class="review-card__stars">★★★★★</div>
+            <p>“Ambiente impecável, whisky de boas-vindas e uma precisão que não tem igual na
+            cidade. Vale cada centavo — e olha que o preço não é fofinho.”</p>
+            <footer><strong>André Pacheco</strong><span>Avaliação no Google</span></footer>
+          </blockquote>
+          <blockquote class="review-card" data-anim="rise" style="--delay:.16s">
+            <div class="review-card__stars">★★★★★</div>
+            <p>“A toalha quente no final é o diferencial. Você não sai daqui com pressa. Estilo
+            e calma que combinam com o que você cria na vida real.”</p>
+            <footer><strong>Thiago Nogueira</strong><span>Cliente desde 2021</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LOCALIZAÇÃO & HORÁRIOS ===== -->
+    <section class="section location" id="localizacao">
+      <div class="container">
+        <div class="location__grid">
+          <div class="location__info" data-anim="fade-up">
+            <p class="eyebrow">07 — Onde estamos</p>
+            <h2 class="section__title">A casa da <span class="accent">precisão</span></h2>
+
+            <div class="location__block">
+              <h3>Endereço</h3>
+              <p>Av. Brigadeiro 47, Loja 12<br />Jardins, São Paulo — SP</p>
+            </div>
+
+            <div class="location__block">
+              <h3>Contato</h3>
+              <p><a href="tel:+551140021622">+55 11 4002-1622</a><br />
+              <a href="mailto:contato@blade47.com.br">contato@blade47.com.br</a></p>
+            </div>
+
+            <div class="location__block location__hours">
+              <h3>Horários</h3>
+              <div class="hours__row"><span>Seg — Sex</span><strong>09:00 — 20:00</strong></div>
+              <div class="hours__row"><span>Sábado</span><strong>09:00 — 18:00</strong></div>
+              <div class="hours__row"><span>Domingo</span><strong>Fechado · somente agendado</strong></div>
+            </div>
+
+            <a href="#agendar" class="btn btn--accent js-book">Agendar horário</a>
+          </div>
+
+          <div class="location__map" data-anim="fade-up">
+            <div class="map">
+              <span class="map__pin"></span>
+            </div>
+            <p class="map__note">Estacionamento conveniado a 40m · 2 min do metrô Brigadeiro</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== CTA FINAL ===== -->
+      <div class="cta-final" id="agendar">
+        <div class="container">
+          <div class="cta-final__inner" data-anim="rise">
+            <p class="eyebrow">Seu horário o espera</p>
+            <h2 class="cta-final__title">Pronto para a assinatura<br />da rotina à altura de você?</h2>
+            <p class="cta-final__lead">Agende em menos de um minuto. Confirmação imediata,
+            sem fila, sem pressa.</p>
+            <div class="cta-final__actions">
+              <a href="#agendar" class="btn btn--accent btn--lg js-book">Agendar horário</a>
+              <a href="tel:+551140021622" class="btn btn--ghost btn--lg">Ligar: +55 11 4002-1622</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="brand__mark">47</span>
+        <div class="footer__brand-text">
+          <span class="footer__brand-name">BLADE 47</span>
+          <span class="footer__brand-sub">Barbearia de precisão</span>
+        </div>
+        <p class="footer__tag">Precisão, ritual e estilo para o homem contemporâneo.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Institucional</h4>
+        <a href="#servicos">Serviços</a>
+        <a href="#precos">Preços</a>
+        <a href="#barbeiros">Barbeiros</a>
+        <a href="#experiencia">Experiência</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Visite</h4>
+        <a href="#localizacao">Av. Brigadeiro 47, Jardins</a>
+        <a href="#localizacao">São Paulo — SP</a>
+        <a href="tel:+551140021622">+55 11 4002-1622</a>
+        <a href="mailto:contato@blade47.com.br">contato@blade47.com.br</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Horários</h4>
+        <span>Seg — Sex · 09h às 20h</span>
+        <span>Sábado · 09h às 18h</span>
+        <span>Domingo · agendado</span>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 BLADE 47. Todos os direitos reservados.</p>
+      <p class="footer__social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="WhatsApp">WhatsApp</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===== BOOKING MODAL ===== -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal__backdrop js-book-close"></div>
+    <div class="modal__panel">
+      <button class="modal__close js-book-close" aria-label="Fechar">×</button>
+      <p class="eyebrow">Agendamento</p>
+      <h2 class="modal__title">Reserve sua cadeira</h2>
+
+      <form id="bookingForm" class="booking-form" novalidate>
+        <label class="field">
+          <span>Serviço</span>
+          <select name="servico" required>
+            <option value="">Selecione um serviço</option>
+            <option value="Corte Clássico — R$ 85 / 40 min">Corte Clássico — R$ 85 · 40 min</option>
+            <option value="Corte + Barba — R$ 130 / 70 min">Corte + Barba — R$ 130 · 70 min</option>
+            <option value="Ritual Completo — R$ 150 / 90 min">Ritual Completo — R$ 150 · 90 min</option>
+            <option value="Barba Executiva — R$ 60 / 30 min">Barba Executiva — R$ 60 · 30 min</option>
+            <option value="Sobrancelha & Acabamento — R$ 30 / 15 min">Sobrancelha & Acabamento — R$ 30 · 15 min</option>
+            <option value="Tratamento Capilar — R$ 55 / 30 min">Tratamento Capilar — R$ 55 · 30 min</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Barbeiro</span>
+          <select name="barbeiro" required>
+            <option value="">Qualquer especialista</option>
+            <option value="Rafael Moreira">Rafael Moreira — Cortes Clássicos</option>
+            <option value="Lucas Ferraz">Lucas Ferraz — Barba & Navalha</option>
+            <option value="Diego Santana">Diego Santana — Técnica & Estilo</option>
+          </select>
+        </label>
+
+        <div class="form__row">
+          <label class="field">
+            <span>Data</span>
+            <input type="date" name="data" required />
+          </label>
+          <label class="field">
+            <span>Horário</span>
+            <select name="horario" required>
+              <option value="">Escolha</option>
+              <option>09:00</option>
+              <option>10:30</option>
+              <option>12:00</option>
+              <option>14:00</option>
+              <option>15:30</option>
+              <option>17:00</option>
+              <option>18:30</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Nome completo</span>
+          <input type="text" name="nome" placeholder="Seu nome" required />
+        </label>
+
+        <label class="field">
+          <span>WhatsApp / Telefone</span>
+          <input type="tel" name="telefone" placeholder="(11) 90000-0000" required />
+        </label>
+
+        <div class="modal__policy">
+          <p>Política de cancelamento: com aviso de 6h, sem custo. Atrasos acima de 10 min
+          podem ser reagendados a critério da casa.</p>
+        </div>
+
+        <button type="submit" class="btn btn--accent btn--block btn--lg">Confirmar agendamento</button>
+        <p class="form__foot">Confirmação imediata por WhatsApp. Só o melhor espera por você.</p>
+      </form>
+
+      <div class="modal__success" id="bookingSuccess" hidden>
+        <div class="modal__success-icon">✓</div>
+        <h3>Horário reservado!</h3>
+        <p id="successMessage">Sua solicitação foi recebida. Confirmaremos por WhatsApp
+        em instantes.</p>
+        <button class="btn btn--ghost js-book-close">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

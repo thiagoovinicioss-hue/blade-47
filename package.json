@@ -1,0 +1,12 @@
+{
+  "name": "blade47-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page premium BLADE 47 — barbearia de precisão",
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}
